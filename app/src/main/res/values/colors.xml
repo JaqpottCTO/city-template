@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="evertisky_blue">#007BFF</color>
+    <color name="evertisky_accent">#7E8DDF</color>
+    <color name="evertisky_background">#FFFFFF</color>
+    <color name="evertisky_text">#333333</color>
+    <color name="evertisky_secondary_text">#777777</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="black">#000000</color>
+    <color name="colorPrimary">#2B2531</color>
+    <color name="colorPrimaryDark">#1e223b</color>
+    <color name="PrimaryTextColor">#ffffff</color>
+    <color name="LightTextColor">#b0b2c2</color>
+    <color name="colorWistful">#a2a2d2</color>
+    <color name="SecondaryTextColor">#1a1a31</color>
+    <color name="white">#FFFFFF</color>
+    <color name="dark">#262a41</color>
+    <color name="fordTextColor">#d1cece</color>
+    <color name="blue">#6d5fce</color>
+    <color name="darkblue">#353b58</color>
+    <color name="lineColor">#7d8090</color>
+    <color name="blueTextColor">#3fb7d9</color>
+    <color name="silver">#C0C0C0</color> <!-- Silver color -->
+    <!-- Remove or rename the duplicate gradient_background resource -->
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorTransparentWhite">#80FFFFFF</color>
+    <color name="colorSemiTransparent">#D9000000</color>
+    <color name="colorText">#FFFFFF</color>
+    <color name="colorHint">#B3FFFFFF</color>
+    <color name="colorSilver">#C0C0C0</color>
+    <color name="PrimaryTextCoor">#FFFFFF</color>
+    <color name="SecondaryTextCoor">#FF0000</color>
+
+    <!-- Color definitions for activity levels -->
+    <color name="heatColorHigh">#ff5722</color> <!-- Example: High activity color -->
+    <color name="heatColorMedium">#ff9800</color> <!-- Example: Medium activity color -->
+    <color name="heatColorLow">#4caf50</color> <!-- Example: Low activity color -->
+
+
+
+</resources>

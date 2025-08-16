@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- City Traffic Summary -->
+    <TextView
+        android:id="@+id/cityTrafficTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="City Traffic"
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+    <TextView
+        android:id="@+id/cityTrafficDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Details about city traffic..." />
+
+    <!-- Sector Traffic Summary -->
+    <TextView
+        android:id="@+id/sectorTrafficTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sector Traffic"
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+    <TextView
+        android:id="@+id/sectorTrafficDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Details about sector traffic..." />
+
+    <!-- Vertiport Traffic Summary -->
+    <TextView
+        android:id="@+id/vertiportTrafficTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vertiport Traffic"
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+    <TextView
+        android:id="@+id/vertiportTrafficDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Details about vertiport traffic..." />
+
+</LinearLayout>

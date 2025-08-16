@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="#00FFFFFF">
+
+    <TextView
+        android:id="@+id/sectorName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+    android:layout_weight="1"
+    android:text="Sector Name"
+    android:paddingEnd="8dp"
+    tools:text="Sector Name" />
+
+    <TextView
+        android:id="@+id/activityLevel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:text="Activity Level"
+        tools:text="High" />
+
+    <View
+        android:id="@+id/activityHeatBar"
+        android:layout_width="8dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:background="@color/heatColorLow" />
+
+</LinearLayout>

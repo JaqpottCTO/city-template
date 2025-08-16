@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="option"
+            type="com.evertisky.uamcitytemplatev2.CommercializationOption" />
+    </data>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardElevation="4dp"
+        app:cardUseCompatPadding="true"
+        android:layout_margin="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Logo ImageView -->
+            <ImageView
+                android:id="@+id/optionLogoImageView"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/esky_ball"
+                android:contentDescription="Logo"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/optionNameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/evertisky_brand_text"
+                android:text="@{option.name}" />
+
+            <TextView
+                android:id="@+id/optionDescriptionTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@{option.description}"
+                android:textColor="@color/evertisky_brand_text"/>
+
+            <TextView
+                android:id="@+id/optionPriceRangeTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@{option.priceRange}"
+                android:textColor="@color/evertisky_brand_text"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</layout>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Main Content Placeholder, including the map and other fragments -->
+    <FrameLayout
+        android:id="@+id/mainContentFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Sliding Overlay Controller -->
+    <LinearLayout
+        android:id="@+id/overlayControllerFragmentContainer"
+        android:layout_width="320dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_gravity="start"
+        android:background="#AAFFFFFF"> <!-- Semi-transparent background to see the content below -->
+
+        <!-- Section for clickable assets such as Vertiports, ELAs, etc. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Map and Views Overlays"
+            android:textStyle="bold"
+            android:gravity="center_horizontal" />
+
+        <!-- ListView for Assets, Vertiports, ELAs, etc. -->
+        <ListView
+            android:id="@+id/listViewOverlays"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:entries="@array/overlay_options" />
+
+        <!-- Section for Network Health status indicators -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Network Health"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:gravity="center_horizontal" />
+
+        <!-- ListView for network health statuses -->
+        <ListView
+            android:id="@+id/listViewNetworkHealth"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:entries="@array/network_health_options" />
+
+        <!-- Switches for additional overlay controls like Traffic, Weather -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchTraffic"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Traffic" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchWeather"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Weather" />
+
+            <!-- Additional switches can be added here -->
+        </LinearLayout>
+        <!-- Additional UI components can be added as needed to match the mockup -->
+    </LinearLayout>
+</androidx.drawerlayout.widget.DrawerLayout>

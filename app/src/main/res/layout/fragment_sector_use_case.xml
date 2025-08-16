@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context="com.evertisky.CityAPI.SectorUseCaseFragment">
+
+    <!-- Sector Use Case Title -->
+    <TextView
+        android:id="@+id/sectorUseCaseTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:text="Sector Use Case View" />
+
+    <!-- Real-time Operational Data -->
+    <TextView
+        android:id="@+id/realTimeDataTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:text="Real-time Operational Data" />
+
+    <TextView
+        android:id="@+id/trafficVolume"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Traffic Volume" />
+
+    <!-- RecyclerView for listing operational metrics -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/sectorAPIListRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp" />
+
+    <!-- Placeholder for additional UI elements as needed -->
+
+</LinearLayout>

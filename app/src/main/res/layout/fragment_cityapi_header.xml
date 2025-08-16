@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <!-- City Name Header -->
+    <TextView
+        android:id="@+id/textCityName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="City Name Placeholder"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:layout_alignParentTop="true"
+        android:gravity="center_horizontal" />
+
+    <!-- Sector Name Header -->
+    <TextView
+        android:id="@+id/textSectorName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sector Name Placeholder"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+        android:layout_below="@+id/textCityName"
+        android:gravity="center_horizontal" />
+
+    <!-- Vertiport Name Header -->
+    <TextView
+        android:id="@+id/textVertiportName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vertiport Name Placeholder"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+        android:layout_below="@+id/textSectorName"
+        android:gravity="center_horizontal" />
+
+</RelativeLayout>

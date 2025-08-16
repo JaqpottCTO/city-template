@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "433450315349",
+    "project_id": "uam-city-temp-v2",
+    "storage_bucket": "uam-city-temp-v2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433450315349:android:40178943678f036cc3eedc",
+        "android_client_info": {
+          "package_name": "com.evertisky.uamcitytemplatev2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433450315349-43e50cve0smro7fa704bcs0spgvms3v2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTwstMQ_6iThfGA56K0jiBs71-O45xe24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433450315349-43e50cve0smro7fa704bcs0spgvms3v2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433450315349:android:3c804c0e5161e30bc3eedc",
+        "android_client_info": {
+          "package_name": "com.example.transitionui"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433450315349-43e50cve0smro7fa704bcs0spgvms3v2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTwstMQ_6iThfGA56K0jiBs71-O45xe24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433450315349-43e50cve0smro7fa704bcs0spgvms3v2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

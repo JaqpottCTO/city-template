@@ -1,0 +1,32 @@
+<resources>
+    <string-array name="cities_array">
+        <item>Chicago</item>
+        <item>New York</item>
+        <item>San Francisco</item>
+        <item>Los Angeles</item>
+        <item>Miami</item>
+        <!-- Add more cities as needed -->
+    </string-array>
+
+
+        <string-array name="categories_array">
+            <item>Category 1</item>
+            <item>Category 2</item>
+            <item>Category 3</item>
+            <!-- Add more categories as needed -->
+        </string-array>
+
+    <string-array name="overlay_options">
+        <item>Overlay Option 1</item>
+        <item>Overlay Option 2</item>
+        <item>Overlay Option 3</item>
+        <!-- Add more options as necessary -->
+    </string-array>
+
+    <string-array name="network_health_options">
+        <item>Network Healthy</item>
+        <item>Network Under Load</item>
+        <item>Network Down</item>
+        <!-- Add more statuses as necessary -->
+    </string-array>
+</resources>

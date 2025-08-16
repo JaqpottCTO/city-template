@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="viewModel"
+            type="com.evertisky.uamcitytemplatev2.ConfirmationViewModel" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:visibility="visible"
+        tools:context=".ConfirmationActivity">
+
+       <!-- Selected Vertiport -->
+        <TextView
+            android:id="@+id/selectedVertiportTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text='@{viewModel.selectedVertiport != null ? viewModel.selectedVertiport.toString() : "N/A"}' />
+
+        <!-- Selected FATOs -->
+        <TextView
+            android:id="@+id/selectedFATOTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/selectedVertiportTextView"
+            android:layout_marginTop="16dp"
+            android:text='@{viewModel.selectedFATO != null ? viewModel.selectedFATO.toString() : "N/A"}' />
+
+        <!-- Selected Ownership Model -->
+        <TextView
+            android:id="@+id/selectedOwnershipModelTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/selectedFATOTextView"
+            android:layout_marginTop="16dp"
+            android:text='@{viewModel.selectedOwnershipModel != null ? viewModel.selectedOwnershipModel.toString() : "N/A"}' />
+
+        <!-- Selected Commercialization Options -->
+        <TextView
+            android:id="@+id/selectedCommercializationOptionsTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/selectedOwnershipModelTextView"
+            android:layout_marginTop="16dp"
+            android:text='@{viewModel.selectedCommercializationOptions != null ? viewModel.selectedCommercializationOptions.toString() : "N/A"}' />
+
+        <!-- Selected Funding Model -->
+        <TextView
+            android:id="@+id/selectedFundingModelTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/selectedCommercializationOptionsTextView"
+            android:layout_marginTop="16dp"
+            android:text='@{viewModel.selectedFundingModel != null ? viewModel.selectedFundingModel.toString() : "N/A"}' />
+
+    </RelativeLayout>
+</layout>

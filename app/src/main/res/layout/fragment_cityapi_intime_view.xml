@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Title for the Intime View -->
+    <TextView
+        android:id="@+id/intimeMap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="In-Time City Updates"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textStyle="bold"
+        android:padding="8dp"/>
+
+    <!-- Add a MapView or similar component -->
+    <com.google.android.gms.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- RecyclerView for showing real-time updates -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/updatesRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical"/>
+
+</LinearLayout>

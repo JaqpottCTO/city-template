@@ -1,0 +1,27 @@
+<!-- Layout file: fragment_api_city_traffic_summary.xml -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Placeholder container for City Traffic Summary -->
+    <FrameLayout
+        android:id="@+id/cityTrafficSummaryContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+
+    <!-- Placeholder container for Sector Traffic Summary -->
+    <FrameLayout
+        android:id="@+id/sectorTrafficSummaryContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+
+    <!-- Placeholder container for Vertiport Traffic Summary -->
+    <FrameLayout
+        android:id="@+id/vertiportTrafficSummaryContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+
+</FrameLayout>
